@@ -1,0 +1,192 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;900&display=swap');
+
+body {
+    background: radial-gradient(circle at top left, #1a0b2e, #0d0614 100%);
+    color: #e0e0e0;
+    font-family: 'Inter', sans-serif;
+    min-height: 100vh;
+    margin: 0;
+    padding: 0;
+}
+
+/* Premium Title */
+h1, .h1 {
+    font-weight: 900;
+    background: linear-gradient(135deg, #00f2fe 0%, #4facfe 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    text-shadow: 0px 4px 20px rgba(79, 172, 254, 0.3);
+    letter-spacing: -1px;
+}
+
+/* Glassmorphism Cards */
+.card {
+    background: rgba(255, 255, 255, 0.03) !important;
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border: 1px solid rgba(255, 255, 255, 0.05) !important;
+    border-radius: 16px !important;
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1) !important;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    overflow: hidden;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 40px rgba(0, 242, 254, 0.1) !important;
+    border-color: rgba(0, 242, 254, 0.2) !important;
+}
+
+.card-header {
+    background: rgba(255, 255, 255, 0.02) !important;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05) !important;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    color: #fff;
+}
+
+.card-title {
+    font-weight: 600;
+    color: #ffffff;
+}
+
+/* Button Styling */
+.btn-primary {
+    background: linear-gradient(135deg, #00f2fe 0%, #4facfe 100%) !important;
+    border: none !important;
+    border-radius: 8px !important;
+    font-weight: 600 !important;
+    box-shadow: 0 4px 15px rgba(79, 172, 254, 0.4) !important;
+    transition: all 0.3s ease !important;
+    color: #fff !important;
+}
+
+.btn-primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(79, 172, 254, 0.6) !important;
+}
+
+/* Dropdowns and Inputs */
+.Select-control {
+    background-color: rgba(255, 255, 255, 0.05) !important;
+    border: 1px solid rgba(255, 255, 255, 0.1) !important;
+    border-radius: 8px !important;
+    color: #fff !important;
+    transition: all 0.3s ease;
+}
+
+.Select-control:hover {
+    border-color: rgba(0, 242, 254, 0.5) !important;
+}
+
+.Select-value-label {
+    color: #fff !important;
+}
+
+.Select-menu-outer {
+    background-color: #1a0b2e !important;
+    border: 1px solid rgba(255, 255, 255, 0.1) !important;
+    border-radius: 8px !important;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.5) !important;
+}
+
+.Select-option {
+    background-color: transparent !important;
+    color: #e0e0e0 !important;
+}
+
+.Select-option.is-focused, .Select-option:hover {
+    background-color: rgba(0, 242, 254, 0.2) !important;
+    color: #fff !important;
+}
+
+.Select-multi-value-wrapper .Select-value {
+    background-color: rgba(0, 242, 254, 0.2) !important;
+    border: 1px solid rgba(0, 242, 254, 0.3) !important;
+    color: #fff !important;
+    border-radius: 4px;
+}
+
+.Select-value-icon {
+    border-right: 1px solid rgba(0, 242, 254, 0.3) !important;
+    color: #fff !important;
+}
+
+.Select-value-icon:hover {
+    background-color: rgba(0, 242, 254, 0.4) !important;
+    color: #fff !important;
+}
+
+/* Date Picker */
+.DateInput_input {
+    background-color: rgba(255, 255, 255, 0.05) !important;
+    color: #fff !important;
+    border: 1px solid rgba(255, 255, 255, 0.1) !important;
+    border-radius: 8px !important;
+    padding: 8px !important;
+    font-size: 14px !important;
+    font-weight: 500 !important;
+}
+
+.DateRangePickerInput {
+    background-color: transparent !important;
+    border: none !important;
+}
+
+.DateRangePickerInput_arrow {
+    display: none;
+}
+
+/* Tables */
+.dash-table-container .dash-spreadsheet-container .dash-spreadsheet-inner table {
+    font-family: 'Inter', sans-serif !important;
+    border-collapse: separate !important;
+    border-spacing: 0 4px !important;
+}
+
+.dash-table-container .dash-spreadsheet-container .dash-spreadsheet-inner td {
+    background-color: rgba(255, 255, 255, 0.02) !important;
+    border-top: 1px solid rgba(255, 255, 255, 0.05) !important;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05) !important;
+    padding: 12px 15px !important;
+    color: #d1d1d1 !important;
+}
+
+.dash-table-container .dash-spreadsheet-container .dash-spreadsheet-inner th {
+    background-color: rgba(0, 0, 0, 0.2) !important;
+    color: #00f2fe !important;
+    font-weight: 600 !important;
+    border: none !important;
+    padding: 15px !important;
+    text-transform: uppercase;
+    font-size: 12px;
+    letter-spacing: 1px;
+}
+
+.dash-table-container a {
+    color: #4facfe;
+    text-decoration: none;
+    font-weight: 600;
+    transition: color 0.2s;
+}
+
+.dash-table-container a:hover {
+    color: #00f2fe;
+    text-decoration: underline;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+}
+::-webkit-scrollbar-track {
+    background: #0d0614; 
+}
+::-webkit-scrollbar-thumb {
+    background: rgba(255, 255, 255, 0.2); 
+    border-radius: 10px;
+}
+::-webkit-scrollbar-thumb:hover {
+    background: rgba(255, 255, 255, 0.4); 
+}

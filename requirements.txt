@@ -1,0 +1,10 @@
+praw
+vaderSentiment
+dash
+dash-bootstrap-components
+plotly
+pandas
+python-dotenv
+wordcloud
+sqlalchemy
+
